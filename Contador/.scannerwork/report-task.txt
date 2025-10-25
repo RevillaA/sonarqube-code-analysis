@@ -1,0 +1,6 @@
+projectKey=Contador
+serverUrl=http://localhost:9000
+serverVersion=25.10.0.114319
+dashboardUrl=http://localhost:9000/dashboard?id=Contador
+ceTaskId=7874464b-cc99-42f6-abe0-ff8f4abe8272
+ceTaskUrl=http://localhost:9000/api/ce/task?id=7874464b-cc99-42f6-abe0-ff8f4abe8272
